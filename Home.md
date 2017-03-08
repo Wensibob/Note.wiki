@@ -15,7 +15,7 @@
 * 变迁主界面标有时间，并且按照编辑时间从新到旧进行排列
 
 ## 效果
-![效果图](http://github.com/Wensibob/Note/raw/master/screenshot/1.gif)
+![效果图](/screenshot/1.gif)
 
 **Talk is cheap,show me your code**
 

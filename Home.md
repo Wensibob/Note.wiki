@@ -15,7 +15,7 @@
 * 变迁主界面标有时间，并且按照编辑时间从新到旧进行排列
 
 ## 效果
-![效果图](/screenshot/1.gif)
+![效果图](https://github.com/Wensibob/Note/raw/master/screenshot/1.gif)
 
 **Talk is cheap,show me your code**
 
@@ -252,7 +252,7 @@ public abstract class HidingScrollListener extends RecyclerView.OnScrollListener
 android:clipToPadding="false"
 android:paddingTop="?attr/actionBarSize"
 ```
-![bug截图](http://github.com/Wensibob/Note/raw/master/screenshot/2.png)    
+![bug截图](https://github.com/Wensibob/Note/raw/master/screenshot/2.png)    
 完整的布局代码如下：   
 * main_activity.xml
 
